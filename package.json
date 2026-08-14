@@ -1,0 +1,16 @@
+{
+  "name": "lummora-engineering-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LUMMORA Engineering Projects Private Limited — public website + admin panel with a shared backend (Vercel + Upstash Redis + Vercel Blob).",
+  "engines": {
+    "node": ">=20.x"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.38.2",
+    "@vercel/blob": "^2.8.0"
+  }
+}
